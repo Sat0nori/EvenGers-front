@@ -1,0 +1,30 @@
+C:\Users\pmoir\Code\Alt\Evengers\Front
+├── cypress
+├── cypress.config.ts
+├── eslint.config.js
+├── index.html
+├── node_modules
+├── package-lock.json
+├── package.json
+├── public
+├── src
+|  ├── App.tsx
+|  ├── assets
+|  ├── components
+|  ├── data
+|  ├── hooks
+|  ├── index.css
+|  ├── interfaces
+|  ├── main.tsx
+|  ├── pages
+|  ├── services
+|  ├── store
+|  └── vite-env.d.ts
+├── .env
+├── .prettierrc
+├── tsconfig.app.json
+├── tsconfig.json
+├── tsconfig.node.json
+└── vite.config.ts
+
+
